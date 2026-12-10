@@ -1,0 +1,6 @@
+{
+  "name": "KryptonVault — Digital Storefront & Commerce Engine",
+  "description": "High-security digital product storefront with automated and manual delivery, multi-gateway encrypted checkout, customer order vault, installer wizard, and hidden multilingual admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
